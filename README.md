@@ -36,8 +36,8 @@ A professional PACS-style medical imaging application that uses deep learning to
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/yourusername/chest-ct-diagnostic.git
-cd chest-ct-diagnostic
+git clone https://github.com/muhammadtihame/Cancer-Detection_Using_CNN.git
+cd Cancer-Detection_Using_CNN
 ```
 
 ### 2. Start the Backend
